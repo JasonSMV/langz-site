@@ -4,7 +4,7 @@ To report a problem or ask a question, open an issue at <https://github.com/Jaso
 
 Please include:
 
-- the Langz version (Settings, About),
+- the Langz version (shown on `chrome://extensions`),
 - your browser name and version,
 - what you did, what you expected, and what happened.
 

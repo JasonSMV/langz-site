@@ -13,7 +13,7 @@ Langz is a browser extension for learning a language from video subtitles. This 
 
 ## Data stored on your device
 
-Langz stores your learning data in your browser's extension storage. It stays there until you delete it, reset Langz, or uninstall the extension. Export and restore files are created and read only when you choose to.
+Langz stores your learning data in your browser's extension storage. It stays there until you delete it in Langz or uninstall the extension. Export and restore files are created and read only when you choose to.
 
 API keys you enter for an AI provider are stored in extension storage on your device. They are never shown again after entry and are included in an export only if you choose to encrypt them with a passphrase.
 
@@ -42,7 +42,7 @@ The use of information received from Google APIs and the Chrome Web Store will a
 
 ## Deleting your data
 
-Use Reset in Langz settings, or uninstall the extension, to delete everything Langz stored in your browser.
+Delete individual cards and dictionaries in Langz, or uninstall the extension to delete everything Langz stored in your browser.
 
 ## Changes
 
