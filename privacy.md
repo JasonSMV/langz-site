@@ -1,6 +1,6 @@
 # Langz privacy policy
 
-Effective 28 November 2026.
+Effective 30 November 2026.
 
 Langz is a browser extension for learning a language from video subtitles. This policy describes what the extension does with your data.
 
@@ -17,6 +17,8 @@ Langz stores your learning data in your browser's extension storage. It stays th
 
 API keys you enter for an AI provider are stored in extension storage on your device. They are never shown again after entry and are included in an export only if you choose to encrypt them with a passphrase.
 
+The ChatGPT and Claude options reuse the account you are already logged in to in your browser. For Claude, Langz checks that your claude.ai login cookie exists and your browser attaches it to requests to claude.ai; Langz does not store, show, export, or send that cookie anywhere else. For ChatGPT, Langz uses your existing chatgpt.com login in the background tab and never reads your credentials. These options are experimental and not supported by OpenAI or Anthropic; their handling of your messages follows your account's terms and settings.
+
 ## Data that leaves your device
 
 Langz sends data only when you act, and only to the destination shown in the extension:
@@ -26,6 +28,9 @@ Langz sends data only when you act, and only to the destination shown in the ext
 | Online dictionary lookup | The word or phrase you look up | The dictionary site you chose |
 | AI chat sources | The prompt you send, which may include the subtitle sentence | The AI chat site you chose |
 | AI conversations with your API key | Your messages and any subtitle text you include, with your API key | The AI provider you configured (for example OpenAI or Anthropic) |
+| AI conversations with your ChatGPT account (experimental, off until you turn it on) | Your messages and any subtitle text you include | chatgpt.com, through a background chatgpt.com tab that Langz opens for the conversation and closes when it ends |
+| AI conversations with your Claude account (experimental, off until you turn it on) | Your messages and any subtitle text you include, with your claude.ai login cookie, which your browser attaches | claude.ai |
+| AI availability check | A plain request for a small public file, which can switch an AI off if it stops working. It contains nothing about you or your learning data. Langz makes it when you use an AI. | jasonsmv.github.io |
 | Anki export | Your study card | Anki on your own computer, through AnkiConnect |
 
 Video, subtitles, and pages you open are loaded by the sites that serve them, as they would be without Langz. Langz reads subtitle text from the video you are watching so you can study it; that text is not sent anywhere unless you use one of the features above.
