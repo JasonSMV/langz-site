@@ -17,7 +17,7 @@ Langz stores your learning data in your browser's extension storage. It stays th
 
 API keys you enter for an AI provider are stored in extension storage on your device. They are never shown again after entry and are included in an export only if you choose to encrypt them with a passphrase.
 
-The ChatGPT and Claude options reuse the account you are already logged in to in your browser. For Claude, Langz checks that your claude.ai login cookie exists and your browser attaches it to requests to claude.ai; Langz does not store, show, export, or send that cookie anywhere else. For ChatGPT, Langz uses your existing chatgpt.com login in the background tab and never reads your credentials. These options are experimental and not supported by OpenAI or Anthropic; their handling of your messages follows your account's terms and settings.
+The ChatGPT and Claude options reuse the account you are already logged in to in your browser. For Claude, Langz checks that your claude.ai login cookie exists and your browser attaches it to requests to claude.ai; Langz does not store, show, export, or send that cookie anywhere else. For ChatGPT, a Langz script inside the background chatgpt.com tab uses your existing chatgpt.com login to send your message; it does not store the login token or send it anywhere except chatgpt.com. These options are experimental and not supported by OpenAI or Anthropic; their handling of your messages follows your account's terms and settings.
 
 ## Data that leaves your device
 
